@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--green:#145c35;--green2:#1f7a49;--mint:#eaf5ed;--cream:#fbfaf5;--ink:#173326;--muted:#6c7d72;--line:#dce8de;--orange:#f1a63a}
+*{box-sizing:border-box}
+body{margin:0;background:#edf3ed;color:var(--ink);font-family:"Noto Sans Telugu","Manrope",sans-serif;min-height:100vh}
+button{font:inherit;cursor:pointer}
+.app-shell{width:min(100%,760px);margin:0 auto;min-height:100vh;background:var(--cream);padding:22px 20px 18px;box-shadow:0 0 35px #1733260c}
+.topbar{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.brand-mark{width:48px;height:48px;border-radius:16px;background:var(--green);display:grid;place-items:center;font-size:25px}
+.eyebrow{margin:0 0 3px;color:#718476;font-size:12px;font-weight:700;letter-spacing:.04em}
+h1{font-size:23px;margin:0;line-height:1.3}
+h1 span{font:700 13px "Manrope",sans-serif;color:var(--green2);margin-left:5px}
+.demo-pill{margin-left:auto;border:1px solid #cfe2d2;background:#f2f8f2;color:var(--green);border-radius:30px;padding:10px 14px;font-weight:800;font-size:13px}
+.welcome-card{border-radius:22px;background:linear-gradient(120deg,#145c35,#267b4c);color:white;padding:22px;display:flex;justify-content:space-between;align-items:center;overflow:hidden;position:relative}
+.status-dot{display:inline-block;width:8px;height:8px;background:#b8ef9c;border-radius:50%;margin-right:7px}
+.status-text{font-size:12px;color:#d6efdc}
+.welcome-card h2{font-size:23px;margin:12px 0 6px}
+.welcome-card p{font-size:14px;line-height:1.8;margin:0;max-width:490px;color:#e5f4e8}
+.sun-icon{font-size:45px;opacity:.9;margin-left:12px}
+.voice-card,.question-card,.result-card,.fallback-card{background:white;border:1px solid var(--line);border-radius:22px;padding:22px;margin-top:16px;text-align:center}
+.voice-orb{width:90px;height:90px;border-radius:50%;background:#e7f4e9;border:8px solid #f4faf4;margin:0 auto 9px;display:grid;place-items:center;color:var(--green);font-size:35px}
+.voice-orb.listening{animation:pulse 1.2s infinite;background:#d2efd9}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #2c985755}70%{box-shadow:0 0 0 18px #2c985700}100%{box-shadow:0 0 0 0 #2c985700}}
+.voice-title{font-weight:800;font-size:20px;margin:0}
+.voice-subtitle{color:var(--muted);font-size:13px;margin:5px 0 16px}
+.mic-button{border:0;background:var(--green);color:white;padding:15px 25px;border-radius:15px;font-weight:800;font-size:16px;box-shadow:0 5px 0 #0b4325;min-width:210px}
+.mic-button:active{transform:translateY(2px);box-shadow:0 3px 0 #0b4325}
+.mic-button span{margin-right:7px}
+.mic-button.small{min-width:0;padding:12px 18px;font-size:14px;margin-top:14px}
+.transcript{background:#f7faf7;border:1px dashed #cbdccc;border-radius:14px;padding:12px 14px;text-align:left;margin-top:18px;min-height:72px}
+.transcript-label{font-size:11px;color:#7b8d80;font-weight:700}
+.transcript p{font-size:14px;line-height:1.7;margin:5px 0 0}
+.confirm-row{display:flex;gap:10px;margin-top:12px}
+.btn{border:0;border-radius:13px;padding:13px 17px;font-weight:800;font-size:14px}
+.confirm-row .btn{flex:1}
+.btn-yes{background:var(--green);color:white}.btn-no{background:#fff0e9;color:#9b4b24}
+.hidden{display:none!important}
+.section-heading{text-align:left}
+.step-tag{display:inline-block;background:#edf6ee;color:var(--green);font-size:11px;font-weight:800;padding:6px 10px;border-radius:30px}
+h3{margin:9px 0 0;font-size:19px}
+.helper{font-size:13px;color:var(--muted);text-align:left;line-height:1.7}
+.answer-options{display:flex;gap:8px;flex-wrap:wrap}
+.answer-option{border:1px solid var(--line);background:#f8fbf8;color:var(--green);border-radius:12px;padding:10px 13px;font-weight:700}
+.answer-option.selected{background:var(--mint);border-color:var(--green2)}
+.answer-transcript{font-size:13px;color:var(--muted)}
+.result-card{text-align:left}
+.result-heading{display:flex;align-items:center;gap:10px}
+.result-icon{width:48px;height:48px;background:var(--mint);border-radius:15px;display:grid;place-items:center;font-size:25px}
+.result-heading h3{margin:0}
+.result-badge{display:inline-block;margin:17px 0 7px;background:#fff6e6;color:#8b5a13;padding:7px 10px;border-radius:30px;font-size:11px;font-weight:800}
+.result-card h4{font-size:19px;margin:5px 0 8px}
+.result-card p{font-size:14px;line-height:1.8}
+.advice-box{background:#f0f7f0;border-left:4px solid var(--green2);padding:13px 15px;border-radius:12px;margin:14px 0}
+.advice-box p{margin:6px 0 0}
+.safety-note{background:#fff7e9;border:1px solid #f4dfb9;color:#80551c;padding:12px;border-radius:12px;font-size:12px;line-height:1.7}
+.closing-line{font-weight:800;color:var(--green)}
+.result-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
+.result-actions .btn{flex:1}
+.btn-light{background:#edf5ee;color:var(--green)}.btn-primary{background:var(--green);color:white}
+.text-button{background:none;border:0;color:var(--green);font-weight:800;margin-top:15px;padding:8px}
+.symptom-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+.symptom{border:1px solid var(--line);background:#fbfdfb;border-radius:15px;padding:15px 8px;display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--ink);min-height:105px}
+.symptom span{font-size:27px}.symptom b{font-size:12px}
+.trust-strip{display:flex;gap:10px;align-items:flex-start;background:#f5f4eb;border-radius:15px;padding:12px 14px;margin-top:16px;color:#6d684d}
+.trust-strip span{font-size:20px}.trust-strip p{font-size:11px;line-height:1.7;margin:0}
+footer{text-align:center;color:#92a095;font-size:11px;padding:20px 0 4px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#173326;color:white;padding:12px 18px;border-radius:12px;font-size:13px;max-width:90%;z-index:10;box-shadow:0 5px 20px #0002}
+@media(min-width:650px){.app-shell{padding:28px 30px}.symptom-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:380px){.app-shell{padding:16px 13px}.welcome-card{padding:17px}.welcome-card h2{font-size:20px}.voice-card,.question-card,.result-card,.fallback-card{padding:17px}}

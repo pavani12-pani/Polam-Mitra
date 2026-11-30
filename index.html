@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#145c35" />
+  <title>Polam Mitra | పొలం మిత్ర</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">🌱</div>
+      <div>
+        <p class="eyebrow">రైతు కోసం • రైతు భాషలో</p>
+        <h1>పొలం మిత్ర <span>Polam Mitra</span></h1>
+      </div>
+      <button class="demo-pill" id="demoBtn" type="button">▶ Demo</button>
+    </header>
+
+    <section class="welcome-card">
+      <div class="welcome-copy">
+        <span class="status-dot"></span><span class="status-text">మీ పంటకు తోడుగా</span>
+        <h2>నమస్కారం రైతన్నా!</h2>
+        <p>మీ మిరప పంటలో సమస్య ఏమిటో మీ మాటల్లో చెప్పండి. కలిసి తెలుసుకుందాం.</p>
+      </div>
+      <div class="sun-icon" aria-hidden="true">☀️</div>
+    </section>
+
+    <section class="voice-card" aria-live="polite">
+      <div class="voice-orb" id="voiceOrb">
+        <span class="mic-icon">🎙️</span>
+      </div>
+      <p class="voice-title" id="voiceTitle">మాట్లాడండి</p>
+      <p class="voice-subtitle" id="voiceSubtitle">మైక్ బటన్ నొక్కి మీ సమస్య చెప్పండి</p>
+      <button class="mic-button" id="micBtn" type="button">
+        <span>🎙️</span> మాట్లాడండి
+      </button>
+      <div class="transcript" id="transcriptBox">
+        <span class="transcript-label">మీరు చెప్పింది</span>
+        <p id="transcriptText">ఇక్కడ మీ మాటలు కనిపిస్తాయి…</p>
+      </div>
+      <div class="confirm-row hidden" id="confirmRow">
+        <button class="btn btn-yes" id="yesBtn" type="button">అవును</button>
+        <button class="btn btn-no" id="noBtn" type="button">కాదు</button>
+      </div>
+    </section>
+
+    <section class="question-card hidden" id="questionCard">
+      <div class="section-heading">
+        <span class="step-tag" id="questionStep">ప్రశ్న 1 / 3</span>
+        <h3 id="questionText">నాటు వేసి ఎన్ని రోజులైంది?</h3>
+      </div>
+      <p class="helper">మైక్ నొక్కి సమాధానం చెప్పండి లేదా కింద ఉన్న ఎంపికను ఎంచుకోండి.</p>
+      <div class="answer-options" id="answerOptions"></div>
+      <button class="mic-button small" id="answerMicBtn" type="button">🎙️ సమాధానం చెప్పండి</button>
+      <p class="answer-transcript" id="answerTranscript"></p>
+    </section>
+
+    <section class="result-card hidden" id="resultCard">
+      <div class="result-heading">
+        <span class="result-icon">🌿</span>
+        <div><p class="eyebrow">ప్రాథమిక సమాచారం</p><h3>మీ పంట గురించి</h3></div>
+      </div>
+      <div class="result-badge">సంభావ్య కారణం • ఖచ్చితమైన నిర్ధారణ కాదు</div>
+      <h4 id="resultTitle">ఆకు ముడత / పురుగు సమస్య అయి ఉండొచ్చు</h4>
+      <p id="resultDescription"></p>
+      <div class="advice-box">
+        <strong>ఇప్పుడు చేయవలసింది</strong>
+        <p id="resultAdvice"></p>
+      </div>
+      <div class="safety-note">⚠️ మందు పేరు, మోతాదు లేదా కోతకు ముందు వేచి ఉండే రోజులు ఇక్కడ ఊహించి చెప్పము. స్థానిక వ్యవసాయ అధికారి లేదా ధృవీకరించిన సలహాను సంప్రదించండి.</div>
+      <p class="closing-line">పెద్ద నష్టం అయితే, దగ్గర వ్యవసాయ అధికారిని కలవండి.</p>
+      <div class="result-actions">
+        <button class="btn btn-light" id="replayBtn" type="button">🔊 మళ్లీ వినాలా?</button>
+        <button class="btn btn-primary" id="whatsappBtn" type="button">WhatsApp కి పంపాలా?</button>
+      </div>
+      <button class="text-button" id="restartBtn" type="button">మళ్లీ మొదలుపెట్టండి</button>
+    </section>
+
+    <section class="fallback-card hidden" id="fallbackCard">
+      <div class="section-heading"><span class="step-tag">చిత్రం ఎంచుకోండి</span><h3>మీ మొక్కలో ఏ లక్షణం కనిపిస్తోంది?</h3></div>
+      <div class="symptom-grid" id="symptomGrid">
+        <button class="symptom" data-symptom="curled"><span>🍃</span><b>ముడుచుకున్న ఆకులు</b></button>
+        <button class="symptom" data-symptom="yellow"><span>🟡</span><b>పసుపు ఆకులు</b></button>
+        <button class="symptom" data-symptom="spots"><span>⚫</span><b>నల్ల మచ్చలు</b></button>
+        <button class="symptom" data-symptom="powder"><span>⚪</span><b>తెల్ల పొడి</b></button>
+        <button class="symptom" data-symptom="wilting"><span>🥀</span><b>వాడిపోతున్న మొక్క</b></button>
+        <button class="symptom" data-symptom="insects"><span>🐛</span><b>చిన్న పురుగులు</b></button>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>🛡️</span><p><strong>ముందు భద్రత.</strong> ఇది డెమో ప్రోటోటైప్ మాత్రమే. పంట మందులపై తుది నిర్ణయానికి వ్యవసాయ నిపుణుడి సలహా తీసుకోండి.</p>
+    </section>
+
+    <footer>Polam Mitra • రైతు మాటే మా మొదటి అడుగు</footer>
+  </main>
+  <div class="toast hidden" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
